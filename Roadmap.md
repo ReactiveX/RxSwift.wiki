@@ -4,7 +4,7 @@ Here is a rough list of ideas for upcoming versions; I'm open for suggestions:
 * Optimize sinks to work on generic types, and not proxy through ObserverOf
 * Collect feedback, analyse it and prioritize (ease pain points)
 * The focus of next couple of releases will probably be on improving source code readability, performance and documentation.
-* Trying to simplify internal implementation and document it as time allows it. Still not happy with how it looks internally. I think it could be simpler in some cases, and unfortunatelly can't for others, but we'll see.
+* Trying to simplify internal implementation and document it as time allows it. Still not happy with how it looks internally. I think it could be simpler in some cases, and unfortunately can't for others, but we'll see.
 * adding visitor to debug sink trees, that would help for other points here
 * Improving debugging experience. Adding debug printouts of sink trees. Have some ideas on how to do that transparently.
 * Add examples on how to integrate it with other projects
