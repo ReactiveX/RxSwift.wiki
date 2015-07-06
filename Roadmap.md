@@ -25,8 +25,8 @@ This is the core of the framework. Introducing changes here require special care
 
 However, there are some areas where we need help with RxSwift.
 
-- [ ] Adding ObjC wrappers - Ideas, proof of concept, anything :). The internal architecture is prepared for this, just not sure how to do it elegantly in ObjC without `[[[` hell :)
 - [ ] Porting to Swift 2.0
+- [ ] Adding ObjC wrappers - Ideas, proof of concept, anything :). The internal architecture is prepared for this, just not sure how to do it elegantly in ObjC without `[[[` hell :)
 - [ ] Documentation
 - [ ] Adding Linux support - looking for somebody with experience with multithreading in Linux 
 - [ ] PR for any bug detected
