@@ -23,7 +23,7 @@ Naming conventions and operators used in RxSwift will try to conform to [reactiv
 
 This is the core of the framework. Introducing changes here require special care and ***for now*** adding new features will be done internally by the team. For time efficiency and stability reasons I need to make sure that whoever plans to add code has full picture of how RxSwift (and original Microsoft Research version) is designed.
 
-However, there are some areas where we need help with RxSwift.
+However, there are some areas where we need your help with RxSwift.
 
 - [ ] Porting to Swift 2.0
 - [ ] Adding ObjC wrappers - Ideas, proof of concept, anything :). The internal architecture is prepared for this, just not sure how to do it elegantly in ObjC without `[[[` hell :)
