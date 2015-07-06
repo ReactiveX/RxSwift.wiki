@@ -1,3 +1,1 @@
-# Site map
-
-* (Roadmap) [roadmap]
+* [Roadmap](roadmap)
