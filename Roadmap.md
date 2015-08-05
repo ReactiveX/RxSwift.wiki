@@ -36,6 +36,7 @@ Naming conventions and operators used in RxSwift will try to conform to [reactiv
 - [ ] * - Remove using `send*` internally and using `.on(.Next(element))`
 - [ ] * - Moving from `>-` to `.` (curried functions to protocol extensions, this is attempt #2) - one of the reasons why `>-` was chosen was to make it future proof, so in case we transition from `>-` to `.`, users could just find replace `>- ` with `.` because of uniqueness of `>-` operator
 - [ ] RxSwift - removing `OrDie` prefix for functions that fail and just use compiler `throws` overloads (`mapOrDie` becomes `map`)
+- [ ] RxSwift - adding lockless versions of operators to power `RxUnits` project
 
 ## Other
 
@@ -44,9 +45,10 @@ Naming conventions and operators used in RxSwift will try to conform to [reactiv
 
 # Mid-term plans
 
-- [ ] RxObjC (wrapper around Rx) - Proof of concept is done, but waiting for compiler bugs to be solved :(. Still unsure will ObjC have powerful enough generics so we can do `RXObservable<Element>`.
+- [ ] RxUnits - New project build on top of RxSwift that should enable adding `Units` to observables in similar fashion to units in Physics. It should enable writing entirely lockless code transparently with compile time guarantees of correctness. It would also enable compiler to prove properties about `Observable`s, for example, handling errors before binding to UI and making sure observe happens on UI thread, and make code more readable. It's relation with `RxCocoa` project is still unsure.
+- [ ] RxObjC - New project built on top of RxSwift - Proof of concept is done, but waiting for compiler bugs to be solved :(. Still unsure will ObjC have powerful enough generics so we can do `RXObservable<Element>`.
 
 # Long-term plans
-- [ ] Adding Linux support - looking for somebody with experience with multithreading in Linux 
-- [ ] trying to figure out can we use ReactNative "virtual dom" - at this point I don't know much about this
-- [ ] figuring out can we do something like http://cycle.js.org/
+- [ ] RxSwift, RxCocoa - Adding Linux support - looking for somebody with experience with multithreading in Linux 
+- [ ] RxSomethingUndefined - trying to figure out can we use ReactNative "virtual dom" - at this point I don't know much about this
+- [ ] RxSomethingUndefined - figuring out can we do something like http://cycle.js.org/
