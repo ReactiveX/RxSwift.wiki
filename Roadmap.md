@@ -16,45 +16,37 @@ Naming conventions and operators used in RxSwift will try to conform to [reactiv
 ## Pull requests
 
 * Please make pull requests to develop branch.
-* If adding new code, please add unit tests in RxTest project and make sure all unit tests are running (`./pre-release-tests.sh`)
+* If adding new code, please add unit tests in RxTest project and make sure CI isn't broken
 
+[Project] - [Plan]
 
-# RxSwift
+`*` means all projects
 
-This is the core of the framework. Introducing changes here require special care and ***for now*** adding new features will be done internally by the team. For time efficiency and stability reasons I need to make sure that whoever plans to add code has full picture of how RxSwift (and original Microsoft Research version) is designed.
+# Short-term plans
 
-However, there are some areas where we need your help with RxSwift.
+## Porting to Swift 2.0 - Kind of done, but still some open issues there
 
-- [ ] Porting to Swift 2.0 - Kind of done
-- [ ] Working on RxSwift 2.0 version that uses Swift 2.0 constructs
-- [ ] Adding ObjC wrappers - Proof of concept is done, but waiting for compiler bugs to be solved :(
-- [ ] Documentation
+- [ ] RxCocoa - Making `RxDataSourceStarterKit` compilable with Swift 2.0 compiler
+- [ ] RxCocoa - find a way to detect is UICollectionView is in the process of animating changes, and if is, then do reload, otherwise animated update (this creates problems for generic animated updates)
+
+## RxSwift 2.0 version
+
+- [ ] * - Transition from `RxResult` to `do`/`throw`/`catch`
+- [ ] * - Removing using `RxBox` from `Event` enum.
+- [ ] * - Remove using `send*` internally and using `.on(.Next(element))`
+- [ ] * - Moving from `>-` to `.` (curried functions to protocol extensions, this is attempt #2) - one of the reasons why `>-` was chosen was to make it future proof, so in case we transition from `>-` to `.`, users could just find replace `>- ` with `.` because of uniqueness of `>-` operator
+- [ ] RxSwift - removing `OrDie` prefix for functions that fail and just use compiler `throws` overloads (`mapOrDie` becomes `map`)
+
+## Other
+
+- [ ] RxSwift - Inline documentation for operators first (as been suggested by @orta)
+- [ ] RxSwift - optimized `just` and `from` operators
+
+# Mid-term plans
+
+- [ ] RxObjC (wrapper around Rx) - Proof of concept is done, but waiting for compiler bugs to be solved :(. Still unsure will ObjC have powerful enough generics so we can do `RXObservable<Element>`.
+
+# Long-term plans
 - [ ] Adding Linux support - looking for somebody with experience with multithreading in Linux 
-- [ ] PR for any bug detected
-
-This is internal roadmap
-
-- [ ] repeat operator
-- [ ] buffer operator
-- [ ] few other operators left on [rx.io](http://reactivex.io/documentation/operators.html) so we have all of them ported
-
-# RxCocoa
-
-***Please focus your contributions here for now***
-
-- [ ] wrappers for all Cocoa/UIKit apis (`rx_delegate` + `rx_reactiveProperties`) - example in `UISearchBar+Rx.swift`
-- [ ] unit tests for UI integration
-- [ ] find a way to detect is UICollectionView is in the process of animating changes, and if is, then do reload, otherwise animated update (this creates problems for generic animated updates)
-- [ ] that's mostly it :)
-
-Internally 
-
-- [ ] adding small optimizations to project
-
-# RxBlocking - new project
-
-***Please focus your contributions here for now***
-
-Blocking operators for RX used mostly for ***unit testing***. 
-
-We need to port [these operators](https://github.com/Reactive-Extensions/Rx.NET/blob/master/Rx.NET/Source/System.Reactive.Linq/Reactive/Linq/Observable.Blocking.cs)
+- [ ] trying to figure out can we use ReactNative "virtual dom" - at this point I don't know much about this
+- [ ] figuring out can we do something like http://cycle.js.org/
