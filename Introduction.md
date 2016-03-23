@@ -17,3 +17,5 @@ This project has a big community that is growing day by day, helping in creating
 If you want to contribute, please read the [dedicated document](https://github.com/ReactiveX/RxSwift/blob/master/CONTRIBUTING.md) and join the [Slack channel](http://slack.rxswift.org) to discuss any potential improvement to the library.
 
 The official organization promoting and helping building new extensions for/around RxSwift is called [RxSwift Community](https://github.com/rxswiftcommunity). This organization is a collection of projects part of the RxSwift ecosystem and promotes the quality of projects based on RxSwift.
+
+If you want a list of projects using RxSwift, please check the [official community website](http://community.rxswift.org) or check the [projects using RxSwift on Cocoapods](https://cocoapods.org/?q=uses%3Arxswift).
