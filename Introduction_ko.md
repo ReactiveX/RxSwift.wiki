@@ -6,7 +6,7 @@ For more information about ReactiveX, see the [Introduction to ReactiveX](http:/
 RxSwift 는 [ReactiveX (Reactive Extensions)](https://reactivex.io)를 Swift 언어로 구현한 것입니다.
 ReactiveX 는 observable sequences를 이용하여 비동기, 이벤트 기반의 프로그램을 작성하는 라이브러리입니다.
 
-ReactiveX 에 관한 추가 정보는 [Introduction to ReactiveX](http://reactivex.io/intro.html) 페이지에서 확인하실 수 있습니다.
+ReactiveX 에 관한 추가 정보는 [ReactiveX 안내](http://reactivex.io/intro.html) 페이지에서 확인하실 수 있습니다.
 
 <!---
 ### RxSwift is lightweight
@@ -41,7 +41,7 @@ If you want a list of projects using RxSwift, please check the [official communi
 ### RxSwift 는 커뮤니티가 이끌어가는 프로젝트입니다.
 RxSwift 프로젝트는 RxSwift 라이브러리 개발 뿐만 아니라, 새로운 extensions 및 RxSwift 위에서 동작하는 helpers 를 작성하는데 서로 도움을 주며 매일매일 성장하고 있는 큰 커뮤니티입니다.
 
-만약 프로젝트에 참여하고 싶다면, 먼저 [dedicated document](https://github.com/ReactiveX/RxSwift/blob/master/CONTRIBUTING.md) 문서를 읽기 바랍니다. [Slack channel](http://slack.rxswift.org) 를 통해 프로젝트와 관련된 토론에 참여할 수도 있습니다.
+만약 프로젝트에 참여하고 싶다면, 우선 [프로젝트 참여 가이드](https://github.com/ReactiveX/RxSwift/blob/master/CONTRIBUTING.md) 문서를 읽기 바랍니다. 또한, [Slack channel](http://slack.rxswift.org) 를 통해 프로젝트와 관련된 토론에 참여할 수도 있습니다.
 
 RxSwift 와 관련된 새로운 기능 구축 지원 및 프로젝트 활성화는 [RxSwift Community](https://github.com/rxswiftcommunity) 에서 담당하고 있습니다. 이곳은 RxSwift 을 기반으로 하는 주요 프로젝트들이 속해있으며 RxSwift 기반의 프로젝트의 품질을 향상시키는 역할을 합니다.
 
