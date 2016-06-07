@@ -36,7 +36,7 @@ If you want to contribute, please read the [dedicated document](https://github.c
 
 The official organization promoting and helping building new extensions for/around RxSwift is called [RxSwift Community](https://github.com/rxswiftcommunity). This organization is a collection of projects part of the RxSwift ecosystem and promotes the quality of projects based on RxSwift.
 
-If you want a list of projects using RxSwift, please check the [official community website](http://community.rxswift.org) or check the [projects using RxSwift on Cocoapods](https://cocoapods.org/?q=uses%3Arxswift).
+If you want a list of projects using RxSwift, please check the [official community website](http://community.rxswift.org) or check the [projects using RxSwift on CocoaPods](https://cocoapods.org/?q=uses%3Arxswift).
 -->
 ### RxSwift 는 커뮤니티가 이끌어가는 프로젝트입니다.
 RxSwift 프로젝트는 RxSwift 라이브러리 개발 뿐만 아니라, 새로운 extensions 및 RxSwift 위에서 동작하는 helpers 를 작성하는데 서로 도움을 주며 매일매일 성장하고 있는 큰 커뮤니티입니다.
@@ -45,4 +45,4 @@ RxSwift 프로젝트는 RxSwift 라이브러리 개발 뿐만 아니라, 새로�
 
 RxSwift 와 관련된 새로운 기능 구축 지원 및 프로젝트 활성화는 [RxSwift Community](https://github.com/rxswiftcommunity) 에서 담당하고 있습니다. 이곳은 RxSwift 을 기반으로 하는 주요 프로젝트들이 속해있으며 RxSwift 기반의 프로젝트의 품질을 향상시키는 역할을 합니다.
 
-RxSwift 를 사용하는 프로젝트 목록을 확인하고 싶다면, [공식 커뮤니티 홈페이지](http://community.rxswift.org) 또는 [Cocoapods 에서 RxSwift 를 사용한 프로젝트 목록](https://cocoapods.org/?q=uses%3Arxswift)을 참조하세요.
+RxSwift 를 사용하는 프로젝트 목록을 확인하고 싶다면, [공식 커뮤니티 홈페이지](http://community.rxswift.org) 또는 [CocoaPods 에서 RxSwift 를 사용한 프로젝트 목록](https://cocoapods.org/?q=uses%3Arxswift)을 참조하세요.
